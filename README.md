@@ -49,15 +49,6 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/FzAlpha/loyalty-app"><img src="https://portfolio-beige-six-oxsb0gllne.vercel.app/images/work/rewards-platform.webp" alt="Rewards Platform" width="100%" /></a>
-      <br />
-      <b><a href="https://github.com/FzAlpha/loyalty-app">Rewards Platform</a></b> &nbsp;<sub>BACKEND · CLIENT WORK</sub>
-      <br />
-      Backend for a loyalty app on Postgres. It has 14 schema modules behind deny-by-default row-level security, 17 pgTAP test files in CI and 9 Edge Functions.
-      <br />
-      <code>PostgreSQL</code> <code>Supabase</code> <code>TypeScript</code> <code>pgTAP</code>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/FzAlpha/algo-vault"><img src="https://portfolio-beige-six-oxsb0gllne.vercel.app/images/work/algo-vault.webp" alt="AlgoVault" width="100%" /></a>
       <br />
       <b><a href="https://github.com/FzAlpha/algo-vault">AlgoVault</a></b> &nbsp;<sub>FULL STACK</sub>
@@ -66,8 +57,6 @@
       <br />
       <code>C++17</code> <code>SQLite</code> <code>REST</code> <code>JavaScript</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/FzAlpha/api_network_system"><img src="https://portfolio-beige-six-oxsb0gllne.vercel.app/images/work/central-platform.webp" alt="CentralPlatform" width="100%" /></a>
       <br />
@@ -77,6 +66,8 @@
       <br />
       <code>C++23</code> <code>Crow</code> <code>SQLite</code> <code>Docker</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/FzAlpha/custom-linux-shell"><img src="https://portfolio-beige-six-oxsb0gllne.vercel.app/images/work/novashell.webp" alt="NovaShell" width="100%" /></a>
       <br />
@@ -86,8 +77,6 @@
       <br />
       <code>C++23</code> <code>POSIX</code> <code>Signals</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://website-checker-lmdx.vercel.app/"><img src="https://portfolio-beige-six-oxsb0gllne.vercel.app/images/work/velvane.webp" alt="Velvané" width="100%" /></a>
       <br />
@@ -97,6 +86,8 @@
       <br />
       <code>React</code> <code>TypeScript</code> <code>Canvas</code> <code>Motion</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="https://portfolio-beige-six-oxsb0gllne.vercel.app/images/work/manufacturer-site.webp" alt="Manufacturer Catalogue" width="100%" />
       <br />
