@@ -3,7 +3,7 @@
   Portfolio: https://portfolio-beige-six-oxsb0gllne.vercel.app/
 -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6e55a8,100:2457a8&height=210&section=header&text=Hritabrata%20Bardhan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Systems%20%26amp%3B%20Software%20Developer&descSize=18&descAlignY=56&animation=fadeIn" alt="Hritabrata Bardhan, Systems & Software Developer" />
+<img width="100%" src="assets/header.svg" alt="Hritabrata Bardhan, Systems & Software Developer" />
 
 <p align="center">
   <a href="https://portfolio-beige-six-oxsb0gllne.vercel.app/">
@@ -18,8 +18,6 @@
   <a href="mailto:hritabratabardhan13579@gmail.com"><img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:6e55a8,100:2457a8&height=2" alt="" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/about-heading-dark.svg" />
   <img src="assets/about-heading-light.svg" width="100%" alt="(01) About" />
@@ -29,115 +27,31 @@
   I build the parts of a system most people never see: shells, process managers, state engines and the backends on top.
 </p>
 
-<div align="center">
-
-| Building | Studying | Daily driver | Practising |
-| :-: | :-: | :-: | :-: |
-| CentralPlatform,<br />a C++23 server framework | B.Tech CSE<br />Class of 2029 | Arch / EndeavourOS<br />Hyprland · Neovim | DSA in public<br />on LeetCode |
-
-</div>
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-work-dark.svg" />
-  <img src="assets/heading-work-light.svg" width="100%" alt="(02) Selected work: Engineered by hand." />
-</picture>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/FzAlpha/algo-vault"><img src="https://portfolio-beige-six-oxsb0gllne.vercel.app/images/work/algo-vault.webp" alt="AlgoVault" width="100%" /></a>
-      <br />
-      <b><a href="https://github.com/FzAlpha/algo-vault">AlgoVault</a></b> &nbsp;<sub>FULL STACK</sub>
-      <br />
-      C++ HTTP server over SQLite that tracks my LeetCode practice.
-      <br />
-      <code>C++17</code> <code>SQLite</code> <code>REST</code> <code>JavaScript</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/FzAlpha/api_network_system"><img src="https://portfolio-beige-six-oxsb0gllne.vercel.app/images/work/central-platform.webp" alt="CentralPlatform" width="100%" /></a>
-      <br />
-      <b><a href="https://github.com/FzAlpha/api_network_system">CentralPlatform</a></b> &nbsp;<sub>C++ BACKEND</sub>
-      <br />
-      Modular C++23 server framework. Early in development.
-      <br />
-      <code>C++23</code> <code>Crow</code> <code>SQLite</code> <code>Docker</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/FzAlpha/custom-linux-shell"><img src="https://portfolio-beige-six-oxsb0gllne.vercel.app/images/work/novashell.webp" alt="NovaShell" width="100%" /></a>
-      <br />
-      <b><a href="https://github.com/FzAlpha/custom-linux-shell">NovaShell</a></b> &nbsp;<sub>OS INTERNALS</sub>
-      <br />
-      A small Unix shell in modern C++: fork / exec, redirection, signals.
-      <br />
-      <code>C++23</code> <code>POSIX</code> <code>Signals</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://website-checker-lmdx.vercel.app/"><img src="https://portfolio-beige-six-oxsb0gllne.vercel.app/images/work/velvane.webp" alt="Velvané" width="100%" /></a>
-      <br />
-      <b><a href="https://website-checker-lmdx.vercel.app/">Velvané</a></b> &nbsp;<sub>WEB DESIGN</sub>
-      <br />
-      Ten websites in ten styles, from minimal to 3D.
-      <br />
-      <code>React</code> <code>TypeScript</code> <code>Canvas</code> <code>Motion</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://portfolio-beige-six-oxsb0gllne.vercel.app/images/work/manufacturer-site.webp" alt="Manufacturer Catalogue" width="100%" />
-      <br />
-      <b>Manufacturer Catalogue</b> &nbsp;<sub>WEB · CLIENT WORK (PRIVATE)</sub>
-      <br />
-      B2B catalogue and quote form for a garment manufacturer.
-      <br />
-      <code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>Nodemailer</code>
-    </td>
-  </tr>
-</table>
-
-<p align="center"><sub>Earlier work: <a href="https://github.com/FzAlpha/log-Manager">log-Manager</a> · <a href="https://github.com/FzAlpha/chat-program">chat-program</a></sub></p>
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-toolbox-dark.svg" />
-  <img src="assets/heading-toolbox-light.svg" width="100%" alt="(03) Toolbox: Forged in systems." />
-</picture>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,py,java,ts,js,bash,postgres,supabase,sqlite,react,nextjs,tailwind,arch,linux,docker,cmake,git,neovim,vercel&perline=10&theme=dark" alt="C++, C, Python, Java, TypeScript, JavaScript, Bash, PostgreSQL, Supabase, SQLite, React, Next.js, Tailwind, Arch Linux, Linux, Docker, CMake, Git, Neovim, Vercel" />
-</p>
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-practice-dark.svg" />
-  <img src="assets/heading-practice-light.svg" width="100%" alt="(04) Practice, in public." />
-</picture>
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=FzAlpha&show_icons=true&count_private=true&hide_rank=true&custom_title=GitHub%20Stats&hide_border=true&bg_color=1a1b27&title_color=B9A3E3&icon_color=A6C3EA&text_color=C9D1D9&ring_color=6E55A8" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=FzAlpha&layout=compact&langs_count=6&hide_border=true&bg_color=1a1b27&title_color=B9A3E3&text_color=C9D1D9" alt="Top languages" height="165" />
+  <a href="https://github.com/FzAlpha/algo-vault"><b>AlgoVault</b></a> <sub>C++ practice vault</sub> &nbsp;·&nbsp;
+  <a href="https://github.com/FzAlpha/api_network_system"><b>CentralPlatform</b></a> <sub>C++23 server framework</sub><br />
+  <a href="https://github.com/FzAlpha/custom-linux-shell"><b>NovaShell</b></a> <sub>Unix shell</sub> &nbsp;·&nbsp;
+  <a href="https://website-checker-lmdx.vercel.app/"><b>Velvané</b></a> <sub>web design showcase</sub>
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/Fz_Alpha_07/">
-    <img src="https://leetcard.jacoblin.cool/Fz_Alpha_07?theme=dark&font=JetBrains%20Mono&border=0&radius=8" alt="LeetCode stats" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=cpp,c,java,kotlin,py,ts,react,nextjs,postgres,sqlite,linux,arch,docker,git&perline=14&theme=dark" alt="C++, C, Java, Kotlin, Python, TypeScript, React, Next.js, PostgreSQL, SQLite, Linux, Arch Linux, Docker, Git" height="36" />
 </p>
 
-<br />
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=FzAlpha&show_icons=true&count_private=true&hide_rank=true&custom_title=GitHub%20Stats&hide_border=true&bg_color=1a1b27&title_color=B9A3E3&icon_color=A6C3EA&text_color=C9D1D9&ring_color=6E55A8" alt="GitHub stats" height="140" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=FzAlpha&layout=compact&langs_count=6&hide_border=true&bg_color=1a1b27&title_color=B9A3E3&text_color=C9D1D9" alt="Top languages" height="140" />
+</p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-contact-dark.svg" />
-  <img src="assets/heading-contact-light.svg" width="100%" alt="(05) Contact: Let's build something." />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/FzAlpha/FzAlpha/raw/output/github-snake-dark.svg" />
+  <img src="https://github.com/FzAlpha/FzAlpha/raw/output/github-snake.svg" alt="Snake eating my contribution graph" width="100%" />
 </picture>
+
+<p align="center"><a href="https://portfolio-beige-six-oxsb0gllne.vercel.app/"><b>See everything on my portfolio →</b></a></p>
 
 <p align="center">
   <b>Hiring, or have an interesting problem?</b> <a href="mailto:hritabratabardhan13579@gmail.com">Email me</a> · <a href="https://www.linkedin.com/in/hritabrata-bardhan-12b498365/">LinkedIn</a> · Discord <code>fz_alpha_1</code>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2457a8,100:6e55a8&height=120&section=footer" alt="" />
+<img width="100%" src="assets/footer.svg" alt="" />
